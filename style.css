@@ -753,3 +753,31 @@ body.wipe-reset::after {
     min-height: 0;
   }
 }
+/* ---------- NAVBAR di HP sangat sempit (<= 400px) ----------
+   Menu bertambah (About / Event / Results / Contact), jadi ukuran dikecilkan sedikit
+   supaya judul "EDSA CUP 2026" tidak bertabrakan dengan menu. */
+@media (max-width: 400px) {
+  .navbar__brand {
+    margin-left: 0.55rem;
+    gap: 0.35rem;
+  }
+
+  .navbar__logo {
+    height: 30px;
+  }
+
+  .navbar__title {
+    font-size: clamp(0.5rem, 2.55vw, 0.7rem);
+    letter-spacing: 0.08em;
+  }
+
+  .navbar__nav {
+    gap: 0.4rem;
+    margin-right: 0.55rem;
+  }
+
+  .navbar__link {
+    font-size: 0.58rem;
+    letter-spacing: 0;
+  }
+}

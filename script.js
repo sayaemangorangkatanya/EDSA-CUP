@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
 function setupPageTransition(onReady) {
   const body = document.body;
   const LAST_KEY = "edsaLastPage";
-  const ORDER = ["index", "register"];
+  const ORDER = ["index", "register", "results"];
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const pageId = (pathname) => {
