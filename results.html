@@ -13,6 +13,7 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="results.css">
+  <link rel="stylesheet" href="resultsbadminton.css">
 </head>
 <body>
 
@@ -34,13 +35,19 @@
   <main class="page page--results">
 
     <!-- HERO -->
-    <section class="res-hero">
-      <div class="container res-hero__inner">
-        <p class="res-hero__eyebrow reveal">EDSA CUP 2026</p>
-        <h1 class="res-hero__title reveal">FUTSAL RESULTS</h1>
-        <p class="res-hero__sub reveal">Congratulations to all teams! Here are the champions, the match bracket, and the final group standings.</p>
-      </div>
-    </section>
+  <section class="res-hero">
+  <div class="container res-hero__inner">
+    <p class="res-hero__eyebrow reveal">EDSA CUP 2026</p>
+    <h1 class="res-hero__title reveal">FUTSAL RESULTS</h1>
+    <p class="res-hero__sub reveal">Congratulations to all teams! Here are the champions, the match bracket, and the final group standings.</p>
+
+    <!-- pindah antar hasil lomba -->
+    <div class="res-switch reveal" role="group" aria-label="Choose competition">
+      <a href="results.html" class="res-switch__item is-active" aria-current="page">Futsal</a>
+      <a href="resultsbadminton.html" class="res-switch__item">Badminton</a>
+    </div>
+  </div>
+</section>
 
     <!-- CHAMPIONS -->
     <section class="res-section" id="champions">

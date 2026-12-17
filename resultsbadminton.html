@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badminton Results | EDSA Cup 2026</title>
+  <meta name="description" content="EDSA Cup 26 Badminton results: the champions, runners-up and third place of every doubles category.">
+  <link rel="icon" href="Picture/Logo%20only.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="results.css">
+  <link rel="stylesheet" href="resultsbadminton.css">
+</head>
+<body>
+
+  <!-- NAVBAR (klik logo = kembali ke halaman utama) -->
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="navbar__brand">
+      <img src="Picture/Logo%20only.png" alt="EDSA Cup logo" class="navbar__logo">
+      <span class="navbar__title">EDSA CUP 2026</span>
+    </a>
+
+    <nav class="navbar__nav" aria-label="Main navigation">
+      <a href="#dosen" class="navbar__link">Winners</a>
+      <a href="#contact" class="navbar__link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page page--results page--badminton">
+
+    <!-- HERO -->
+    <section class="res-hero">
+      <div class="container res-hero__inner">
+        <p class="res-hero__eyebrow reveal">EDSA CUP 2026</p>
+        <h1 class="res-hero__title reveal">BADMINTON RESULTS</h1>
+        <p class="res-hero__sub reveal">Congratulations to all winners! Here are the champions of every doubles category.</p>
+
+        <!-- pindah antar hasil lomba -->
+        <div class="res-switch reveal" role="group" aria-label="Choose competition">
+          <a href="results.html" class="res-switch__item">Futsal</a>
+          <a href="resultsbadminton.html" class="res-switch__item is-active" aria-current="page">Badminton</a>
+        </div>
+
+        <!-- loncat ke kategori -->
+        <nav class="cat-chips reveal" aria-label="Categories">
+          <a href="#dosen" class="cat-chips__item">Dosen &amp; Tendik</a>
+          <a href="#putri" class="cat-chips__item">Dosen Putri &amp; Mahasiswi</a>
+          <a href="#mahasiswa" class="cat-chips__item">Mahasiswa Putra</a>
+        </nav>
+      </div>
+    </section>
+
+    <!--
+      Tiap kategori = 1 section. Urutan kartu di HTML: juara 2, juara 1, juara 3
+      (supaya juara 1 ada di tengah dan lebih tinggi di desktop).
+      Di HP, juara 1 otomatis tampil paling depan dan sisanya bisa digeser.
+    -->
+
+    <!-- KATEGORI 1: GANDA DOSEN & TENDIK -->
+    <section class="res-section" id="dosen">
+      <div class="container">
+        <h2 class="section-title cat-title reveal">GANDA DOSEN &amp; TENDIK</h2>
+
+        <div class="podium">
+          <article class="award award--second reveal">
+            <img src="Picture/Badminton-Dosen-Juara-2.png" alt="Runner up, Ganda Dosen &amp; Tendik: Lutfi and Safrizal" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--first reveal">
+            <img src="Picture/Badminton-Dosen-Juara-1.png" alt="Champion, Ganda Dosen &amp; Tendik: Khairul Azmy, M.TESOL and Khairul Yasir, Sh.Mag" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--third reveal">
+            <img src="Picture/Badminton-Dosen-Juara-3.png" alt="Third place, Ganda Dosen &amp; Tendik: Ilham, S.Pd. and Dr. Bukhari Ali, M.A" class="award__img" loading="lazy">
+          </article>
+        </div>
+        <p class="swipe-hint">Swipe to see 2nd &amp; 3rd place &rarr;</p>
+
+        <div class="doc-wrap reveal">
+          <a class="doc-btn" href="https://drive.google.com/drive/folders/1Ai9qBJAjdUP_qFS-oqL2kGTAIhYE6f1i?usp=drive_link" target="_blank" rel="noopener noreferrer">E-Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORI 2: GANDA DOSEN PUTRI & MAHASISWI -->
+    <section class="res-section" id="putri">
+      <div class="container">
+        <h2 class="section-title cat-title reveal">GANDA DOSEN PUTRI &amp; MAHASISWI</h2>
+
+        <div class="podium">
+          <article class="award award--second reveal">
+            <img src="Picture/Badminton-Putri-Juara-2.png" alt="Runner up, Ganda Dosen Putri &amp; Mahasiswi: Nasywa Yumna Hanin Tyadi and Dinda Hijjatul Funna Asra" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--first reveal">
+            <img src="Picture/Badminton-Putri-Juara-1.png" alt="Champion, Ganda Dosen Putri &amp; Mahasiswi: Khairatul Muna and Putroe Fathin Ulya" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--third reveal">
+            <img src="Picture/Badminton-Putri-Juara-3.png" alt="Third place, Ganda Dosen Putri &amp; Mahasiswi: Izatul Amanda and Syahida Husna Br Purba" class="award__img" loading="lazy">
+          </article>
+        </div>
+        <p class="swipe-hint">Swipe to see 2nd &amp; 3rd place &rarr;</p>
+
+        <div class="doc-wrap reveal">
+          <a class="doc-btn" href="https://drive.google.com/drive/folders/19qQ81aDKJMMcxTaHoEg1z82gkpes3Xzn?usp=drive_link" target="_blank" rel="noopener noreferrer">E-Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORI 3: GANDA MAHASISWA PUTRA -->
+    <section class="res-section" id="mahasiswa">
+      <div class="container">
+        <h2 class="section-title cat-title reveal">GANDA MAHASISWA PUTRA</h2>
+
+        <div class="podium">
+          <article class="award award--second reveal">
+            <img src="Picture/Badminton-Mahasiswa-Juara-2.png" alt="Runner up, Ganda Mahasiswa Putra: Febri Aldianton and Robih Abyan" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--first reveal">
+            <img src="Picture/Badminton-Mahasiswa-Juara-1.png" alt="Champion, Ganda Mahasiswa Putra: Rizky Fitriadi and Zikri Abda" class="award__img" loading="lazy">
+          </article>
+          <article class="award award--third reveal">
+            <img src="Picture/Badminton-Mahasiswa-Juara-3.png" alt="Third place, Ganda Mahasiswa Putra: Kefin Alwasi and M. Dekky Zaimayadi" class="award__img" loading="lazy">
+          </article>
+        </div>
+        <p class="swipe-hint">Swipe to see 2nd &amp; 3rd place &rarr;</p>
+
+        <div class="doc-wrap reveal">
+          <a class="doc-btn" href="https://drive.google.com/drive/folders/1zVUhqkGrkWfsX-5tCcxI-GhOVC1mSCQd?usp=drive_link" target="_blank" rel="noopener noreferrer">E-Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER: contact -->
+    <footer class="footer" id="contact">
+      <div class="container footer__inner">
+        <img src="Picture/Edsa%20cup.png" alt="EDSA Cup 26" class="footer__logo">
+
+        <div class="footer__info">
+          <div class="footer__col">
+            <h3 class="footer__heading">CONTACT</h3>
+            <ul class="contact-list" id="contact-list">
+              <!-- Diisi otomatis dari script.js (CONFIG.contacts) -->
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">SOCIAL MEDIA</h3>
+            <ul class="contact-list">
+              <li>
+                <a href="#" class="social-link" id="instagram-link" target="_blank" rel="noopener noreferrer">
+                  <svg class="social-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+                  </svg>
+                  <span id="instagram-text">Instagram</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="footer__copy">&copy; 2026 English Department Student Association (EDSA) &middot; UIN Ar-Raniry</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
